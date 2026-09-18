@@ -9,7 +9,7 @@ window.SITE = {
   ownerFullName: "Kennedy [Last Name]", // TODO: replace
   phone: "(000) 000-0000",              // TODO: replace (display format)
   phoneHref: "+10000000000",            // TODO: replace (digits only, with +1)
-  email: "hello@theperfectsolution.tax",  // TODO: replace
+  email: "hello@theperfecttaxsolution.com",  // TODO: replace
   city: "[City]",                       // TODO: e.g. "Birmingham"
   state: "Alabama",
   // Booking link: Calendly, TaxDome, Acuity, Google Appointments — any URL.

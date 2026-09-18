@@ -31,7 +31,7 @@ git push -u origin main
 4. Click **Deploy**. You get a live `something.netlify.app` URL in about a minute.
 5. **Site configuration → Forms → Enable form detection**, then redeploy once. This turns on the contact form (Netlify Forms, 100 free submissions/month).
 6. **Forms → Form notifications → Add notification → Email** → enter Kennedy's email so every "Get Started" submission lands in her inbox.
-7. **Domain management → Add a domain** when she buys `theperfectsolution…` (Netlify gives free HTTPS).
+7. **Domain management → Add a domain** → enter **theperfecttaxsolution.com**. Netlify shows the DNS records to add at the registrar (or you can move the nameservers to Netlify DNS) and issues free HTTPS automatically. Turn on "Force HTTPS" and set `theperfecttaxsolution.com` as the primary domain so `www` redirects to it.
 
 From now on: every push to `main` redeploys the site automatically.
 

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://theperfecttaxsolution.com/sitemap.xml
