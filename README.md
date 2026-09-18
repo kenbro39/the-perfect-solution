@@ -50,7 +50,7 @@ All contact details live in **one file:** `js/site-config.js`
 
 Also:
 - **Photo:** save a portrait as `assets/images/kennedy.webp` (~800px wide) and replace the placeholder block in `about.html` (search for "kennedy.webp").
-- **Social preview image:** add `assets/og-image.png` (1200×630) so links look good when shared on Facebook/Instagram/text.
+- **Social preview image:** add `assets/og-image.jpg` (1200×630) so links look good when shared on Facebook/Instagram/text.
 - **About story:** the "Why I started" paragraphs in `about.html` describe a life-changing season without personal details. Kennedy should read and approve the wording before launch.
 
 ## 4. Editing content
