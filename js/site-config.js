@@ -15,6 +15,9 @@ window.SITE = {
   // Booking link: Calendly, TaxDome, Acuity, Google Appointments — any URL.
   // Until one exists, leave as "contact.html" and the buttons open the form.
   bookingUrl: "contact.html",
+  // Secure client portal (TaxDome, Canopy, Drake Portal, SecureFilePro...). Clients upload
+  // tax documents here. Until it exists, leave as "contact.html" — the buttons will open the form.
+  portalUrl: "contact.html",
   social: {
     instagram: "https://instagram.com/",  // TODO: replace or set to "" to hide
     facebook:  "https://facebook.com/",   // TODO: replace or set to "" to hide

@@ -46,11 +46,13 @@ All contact details live in **one file:** `js/site-config.js`
 | `email` | Business email |
 | `city` | Her Alabama city |
 | `bookingUrl` | Calendly / TaxDome / Acuity link. Leave as `contact.html` until one exists — every "Book an Appointment" button will open the form instead. |
+| `portalUrl` | Secure client portal login (TaxDome, Canopy, Drake Portal…). All document uploads are directed here. Leave as `contact.html` until it exists. |
 | `social.*` | Instagram / Facebook / TikTok URLs. Set to `""` to hide an icon. |
 
 Also:
-- **Photo:** save a portrait as `assets/images/kennedy.webp` (~800px wide) and replace the placeholder block in `about.html` (search for "kennedy.webp").
-- **Social preview image:** add `assets/og-image.jpg` (1200×630) so links look good when shared on Facebook/Instagram/text.
+- **Photo:** `assets/images/kennedy.webp` is in place (hero + About page). Replace the file to change it.
+- **Lifestyle photos:** drop `lifestyle-1.webp`, `lifestyle-2.webp`, `lifestyle-3.webp` into `assets/images/` (portrait 4:5, ~900px wide, WebP). They appear automatically on the home page; until then the panels show as gold-toned cards.
+- **Social preview image:** `assets/og-image.jpg` (1200×630) is included.
 - **About story:** the "Why I started" paragraphs in `about.html` describe a life-changing season without personal details. Kennedy should read and approve the wording before launch.
 
 ## 4. Editing content
@@ -73,6 +75,10 @@ Colors and fonts: top of `css/styles.css` (`:root` block).
 
 Use WebP, compressed, max ~1600px wide for hero/section images and ~800px for portraits. Free converter: https://squoosh.app. Put files in `assets/images/`. Style guide: working moms, laptops, coffee-shop/home-office settings, soft natural light, diverse families, students, gig workers, Alabama community. Avoid corporate stock, dollar signs, stacks of cash, refund promises.
 
-## 6. Preview locally
+## 6. Mobile testing
+
+Tested at 320, 375, 390, 430, 768, 1024, 1280 and 1440px: no horizontal scroll, all tap targets ≥ 48px, form validates, phone/email/portal links resolve. Re-run after any change with any static server and a phone-width browser window.
+
+## 7. Preview locally
 
 Any static server works, e.g. `python3 -m http.server 8080` in this folder, then open http://localhost:8080. (The Netlify form only submits on the live Netlify site.)

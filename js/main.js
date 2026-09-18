@@ -13,6 +13,7 @@
   setAll("[data-phone-text]", function (el) { el.textContent = S.phone; });
   setAll("[data-email-href]", function (el) { el.setAttribute("href", "mailto:" + S.email); });
   setAll("[data-email-text]", function (el) { el.textContent = S.email; });
+  setAll("[data-portal]", function (el) { el.setAttribute("href", S.portalUrl || "contact.html"); if (S.portalUrl && S.portalUrl !== "contact.html") { el.setAttribute("target", "_blank"); el.setAttribute("rel", "noopener"); } });
   setAll("[data-book]", function (el) { el.setAttribute("href", S.bookingUrl || "contact.html"); });
   setAll("[data-city]", function (el) { el.textContent = S.city + ", " + S.state; });
   setAll("[data-owner]", function (el) { el.textContent = S.ownerName; });
