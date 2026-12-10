@@ -17,7 +17,7 @@ window.SITE = {
   bookingUrl: "contact.html",
   // Secure client portal (TaxDome, Canopy, Drake Portal, SecureFilePro...). Clients upload
   // tax documents here. Until it exists, leave as "contact.html" — the buttons will open the form.
-  portalUrl: "contact.html",
+  portalUrl: "https://form.jotform.com/263431050989158",
   social: {
     instagram: "https://instagram.com/",  // TODO: replace or set to "" to hide
     facebook:  "https://facebook.com/",   // TODO: replace or set to "" to hide
