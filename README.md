@@ -44,7 +44,7 @@ All contact details live in **one file:** `js/site-config.js`
 | `ownerFullName` | Kennedy's full name as it should appear on the About page |
 | `phone` / `phoneHref` | Display format + `+1` digits-only version |
 | `email` | Business email |
-| `city` | Her Alabama city |
+| `city` | Leave blank (fully virtual) |
 | `bookingUrl` | Calendly / TaxDome / Acuity link. Leave as `contact.html` until one exists — every "Book an Appointment" button will open the form instead. |
 | `portalUrl` | Secure client portal login (TaxDome, Canopy, Drake Portal…). All document uploads are directed here. Leave as `contact.html` until it exists. |
 | `social.*` | Instagram / Facebook / TikTok URLs. Set to `""` to hide an icon. |
@@ -73,7 +73,7 @@ Colors and fonts: top of `css/styles.css` (`:root` block).
 
 ## 5. Images
 
-Use WebP, compressed, max ~1600px wide for hero/section images and ~800px for portraits. Free converter: https://squoosh.app. Put files in `assets/images/`. Style guide: working moms, laptops, coffee-shop/home-office settings, soft natural light, diverse families, students, gig workers, Alabama community. Avoid corporate stock, dollar signs, stacks of cash, refund promises.
+Use WebP, compressed, max ~1600px wide for hero/section images and ~800px for portraits. Free converter: https://squoosh.app. Put files in `assets/images/`. Style guide: working moms, laptops, coffee-shop/home-office settings, soft natural light, diverse families, students, gig workers, local community. Avoid corporate stock, dollar signs, stacks of cash, refund promises.
 
 ## 6. Mobile testing
 
