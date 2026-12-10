@@ -10,7 +10,7 @@ window.SITE = {
   phone: "(708) 264-0258",
   phoneHref: "+17082640258",
   email: "hello@theperfecttaxsolution.com",  // TODO: replace
-  city: "[City]",                       // TODO: e.g. "Birmingham"
+  city: "",                          // virtual: leave blank to show just the state
   state: "Alabama",
   // Booking link: Calendly, TaxDome, Acuity, Google Appointments — any URL.
   // Until one exists, leave as "contact.html" and the buttons open the form.
