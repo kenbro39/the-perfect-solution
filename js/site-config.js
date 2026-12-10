@@ -7,8 +7,8 @@ window.SITE = {
   businessName: "The Perfect Solution",
   ownerName: "Kennedy",                 // first name shown on the site
   ownerFullName: "Kennedy [Last Name]", // TODO: replace
-  phone: "(000) 000-0000",              // TODO: replace (display format)
-  phoneHref: "+10000000000",            // TODO: replace (digits only, with +1)
+  phone: "(708) 264-0258",
+  phoneHref: "+17082640258",
   email: "hello@theperfecttaxsolution.com",  // TODO: replace
   city: "[City]",                       // TODO: e.g. "Birmingham"
   state: "Alabama",
