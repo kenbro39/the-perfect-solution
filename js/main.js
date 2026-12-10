@@ -14,6 +14,12 @@
   setAll("[data-email-href]", function (el) { el.setAttribute("href", "mailto:" + S.email); });
   setAll("[data-email-text]", function (el) { el.textContent = S.email; });
   setAll("[data-portal]", function (el) { el.setAttribute("href", S.portalUrl || "contact.html"); if (S.portalUrl && S.portalUrl !== "contact.html") { el.setAttribute("target", "_blank"); el.setAttribute("rel", "noopener"); } });
+  /* Portal buttons open the client intake form, so label them that way */
+  setAll("[data-portal]", function (el) {
+    var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), n;
+    while ((n = w.nextNode())) { n.nodeValue = n.nodeValue.replace("Client Portal", "Start Intake").replace(/\bPortal\b/, "Intake"); }
+    el.setAttribute("aria-label", "Start client intake form");
+  });
   setAll("[data-book]", function (el) { el.setAttribute("href", S.bookingUrl || "contact.html"); });
   setAll("[data-city]", function (el) { el.textContent = (S.city && S.city.charAt(0) !== "[") ? S.city + ", " + S.state : S.state; });
   setAll("[data-owner]", function (el) { el.textContent = S.ownerName; });
