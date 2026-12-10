@@ -6,7 +6,7 @@
 window.SITE = {
   businessName: "The Perfect Solution",
   ownerName: "Kennedy",                 // first name shown on the site
-  ownerFullName: "Kennedy [Last Name]", // TODO: replace
+  ownerFullName: "Kennedy Brown",
   phone: "(708) 264-0258",
   phoneHref: "+17082640258",
   email: "hello@theperfecttaxsolution.com",  // TODO: replace
