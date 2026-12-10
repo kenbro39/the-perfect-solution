@@ -14,7 +14,7 @@ window.SITE = {
   state: "",
   // Booking link: Calendly, TaxDome, Acuity, Google Appointments — any URL.
   // Until one exists, leave as "contact.html" and the buttons open the form.
-  bookingUrl: "contact.html",
+  bookingUrl: "https://calendar.app.google/pVH8MLhcy6U9kWXB6",
   // Secure client portal (TaxDome, Canopy, Drake Portal, SecureFilePro...). Clients upload
   // tax documents here. Until it exists, leave as "contact.html" — the buttons will open the form.
   portalUrl: "https://form.jotform.com/263431050989158",
