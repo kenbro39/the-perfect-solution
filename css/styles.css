@@ -502,3 +502,8 @@ p { margin: 0 0 1em; }
   body { font-size: 18px; }
   .hero__text { padding: 112px 0 120px; }
 }
+
+/* ---------- ETax logo ---------- */
+.brand__mark { width: auto; height: 48px; max-width: 120px; object-fit: contain; }
+.site-header .brand__mark { mix-blend-mode: multiply; }
+.site-footer .brand__mark { background: #fff; border-radius: 8px; padding: 4px 6px; height: 52px; }
